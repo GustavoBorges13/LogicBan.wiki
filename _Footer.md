@@ -1,4 +1,4 @@
 - Inicio
-- Tutorial
+- [Tutorial](https://github.com/GustavoBorges13/LogicBan/wiki/Como-jogar-(Tutorial))
 - Sobre
 - Contato
