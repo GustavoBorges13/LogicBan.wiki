@@ -1,3 +1,4 @@
-- Home
-- About
-- Contact
+- Inicio
+- Tutorial
+- Sobre
+- Contato
