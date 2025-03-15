@@ -1,4 +1,4 @@
 - Inicio
-- Como Jogar
-- About
-- Contact
+- Tutorial
+- Sobre
+- Contato
