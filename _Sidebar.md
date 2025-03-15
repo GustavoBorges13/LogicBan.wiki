@@ -1,3 +1,4 @@
-- Home
+- Inicio
+- Como Jogar
 - About
 - Contact
